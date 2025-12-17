@@ -1,0 +1,68 @@
+:host {
+    display: block;
+    background-color: #333;
+    height: 60px;
+  }
+  
+  .logo {
+    height: 60px;
+    position: absolute;
+    top: 0;
+    left: 0;
+  }
+  
+  .topnav-container {
+    padding: 10px 30px;
+  }
+  
+  .btn {
+    margin: 0 30px;
+  }
+  
+  .btn-dark {
+    background-color: #555;
+  }
+  
+  .demoMenu {
+    float: right;
+  
+    .logout {
+      color: #ddd;
+      margin: 0;
+      padding-left: 0;
+      padding-right: 0;
+    }
+     .dropdown-toggle {
+       margin-right: 0;
+     }
+  
+     hr {
+       margin: 6px 0;
+     }
+  
+     .dropdown-item {
+       color: #d9534f;
+       cursor: pointer;
+     }
+  
+     .dropdown-item:focus, .dropdown-item:hover {
+       background-color: #d9534f;
+       color: white;
+     }
+  
+     .dropdown-item:active {
+       background-color: #d9534f;
+       color: white;
+       outline-color: #d9534f;
+     }
+  
+     .dropdown-menu {
+       box-shadow: 0 0 5px rgba(0,0,0,0.5);
+       border: none;
+     }
+  
+     .dropdown-menu:hover {
+       background-color: #d9534f;
+     }
+  }
+  

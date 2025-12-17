@@ -1,0 +1,39 @@
+<div class="wrapper">
+  <div class="content">
+    <div class="header">
+      <h4>SELECT DEMO</h4>
+      <!-- <input type="text" name="search" placeholder="search" [(ngModel)]="search"> -->
+    </div>
+    <div class="demo-list">
+      <div class="demo-item">
+        <div class="demo-name new-demo" routerLink="demo/new">
+          + CREATE NEW DEMO
+        </div>
+      </div>
+      <!-- <div class="demo-item" *ngFor="let demo of demos | demoNameFilter:search" [routerLink]="'demo/' + demo.id">
+        <hr />        
+        <div class="demo-name">
+            {{ demo.demoName }}
+        </div>
+      </div> -->
+      <div class="demo-item" [routerLink]="'demo/1'">
+        <hr />        
+        <div class="demo-name">
+            ABC Demo
+        </div>
+      </div>
+      <div class="demo-item" [routerLink]="'demo/2'">
+        <hr />        
+        <div class="demo-name">
+            AlphaStaff
+        </div>
+      </div>
+      <div class="demo-item" [routerLink]="'demo/3'">
+        <hr />        
+        <div class="demo-name">
+            XYZ Demo
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,27 @@
+:host {
+    display: block;
+    height: 100%;
+    overflow-x: hidden;
+  }
+  
+  .wrapper {
+    display: flex;
+    height: 100%;
+  }
+  
+  .nav-wrapper, .section-wrapper {
+    margin: 10px;
+    border-radius: 6px;
+    border: 2px solid #ccc;
+    background-color: white;
+  }
+  
+  .nav-wrapper {
+    width: 200px;
+  }
+  
+  .section-wrapper {
+    margin-left: 0;
+    flex-grow: 1;
+  }
+  

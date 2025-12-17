@@ -1,0 +1,23 @@
+:host {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+
+.form-container {
+  border-radius: 6px;
+  border: 2px solid #ccc;
+  background-color: white;
+  width: 600px;
+  padding: 30px;
+  margin-top: 20px;
+}
+
+.btnLogin {
+  margin-top: 20px;
+}
+
+.help-block {
+  color: red;
+}

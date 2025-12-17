@@ -1,0 +1,83 @@
+:host {
+  display: block;
+  height: 100%;
+}
+
+.wrapper {
+  margin: 10px auto;
+  width: 650px;
+  border-radius: 6px;
+  border: 2px solid #ccc;
+  background-color: white;
+  height: calc(100% - 20px);
+  overflow-y: auto;
+}
+
+.content {
+  margin: 0 auto;
+}
+
+.header {
+  display: flex;
+  background-color: #ee0000;
+  padding: 30px 30px;
+}
+
+h4 {
+  width: 70%;
+  color: white;
+  margin-bottom: 0;
+}
+
+input {
+  width: 200px;
+  padding: 2px;
+  padding-left: 30px;
+  border: none;
+  border-radius: 20px;
+  background: url("../../../assets/img/search.png") no-repeat;
+  background-position: 6px 50%;
+  background-size: 18px 18px;
+  background-color: white;
+}
+
+input:focus {
+  outline: none;
+}
+
+.demo-list {
+  flex-grow: 1;
+  margin-bottom: 60px;
+}
+
+.demo-item hr {
+  margin: 0;
+  margin: 0 30px;
+}
+
+.demo-name {
+  padding: 20px 30px;
+}
+
+.new-demo {
+  font-weight: bold;
+  color: #ee0000;
+}
+
+.new-demo:hover {
+  color: white;
+}
+
+.demo-item:hover {
+  background-color: #ee0000;
+  color: white;
+  font-weight: bold;
+}
+
+.demo-item:focus, .demo-item:active {
+  outline-color: #ee0000;
+}
+
+.demo-name:focus, .demo-name:active {
+  outline: none;
+}
